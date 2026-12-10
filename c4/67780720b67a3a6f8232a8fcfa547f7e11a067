@@ -1,0 +1,19 @@
+README.md
+  s_aaf0cdd464fdee::t_6bfbb086fb69cc 184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c467780720b67a3a6f8232a8fcfa547f7e11a067",
+  "prompts": {},
+  "sessions": {
+    "s_aaf0cdd464fdee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6b95fe3f-bcbb-41ab-b4a4-ac16953c5ac1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
